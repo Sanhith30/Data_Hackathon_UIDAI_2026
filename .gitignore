@@ -42,10 +42,15 @@ api_data_aadhar_enrolment/*.csv
 api_data_aadhar_demographic/*.csv
 api_data_aadhar_biometric/*.csv
 
+# Large processed data files (keep only essential)
+outputs/processed_data/*_cleaned.csv
+outputs/processed_data/*_featured.csv
+
 # Keep directory structure
 !api_data_aadhar_enrolment/.gitkeep
 !api_data_aadhar_demographic/.gitkeep
 !api_data_aadhar_biometric/.gitkeep
+!outputs/processed_data/.gitkeep
 
 # Temporary files
 *.tmp
