@@ -37,10 +37,15 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Data files (optional - uncomment if you want to exclude large CSV files)
-# api_data_aadhar_enrolment/*.csv
-# api_data_aadhar_demographic/*.csv
-# api_data_aadhar_biometric/*.csv
+# Data files (excluded due to GitHub size limits)
+api_data_aadhar_enrolment/*.csv
+api_data_aadhar_demographic/*.csv
+api_data_aadhar_biometric/*.csv
+
+# Keep directory structure
+!api_data_aadhar_enrolment/.gitkeep
+!api_data_aadhar_demographic/.gitkeep
+!api_data_aadhar_biometric/.gitkeep
 
 # Temporary files
 *.tmp
