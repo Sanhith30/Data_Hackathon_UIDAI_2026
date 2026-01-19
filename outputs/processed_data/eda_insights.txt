@@ -1,0 +1,8 @@
+KEY INSIGHTS FROM EXPLORATORY DATA ANALYSIS
+================================================================================
+
+1. Uttar Pradesh leads with 1,002,631 total enrollments
+2. Average enrollment growth rate: 724.48%
+3. Peak enrollment day: Tuesday
+4. Update-to-Enrollment ratio: 6.864
+5. Dominant age group: 0-5 years (3,474,389 enrollments)

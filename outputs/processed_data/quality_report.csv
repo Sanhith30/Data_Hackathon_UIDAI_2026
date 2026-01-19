@@ -1,0 +1,4 @@
+Dataset,Total Records,Missing %,Duplicates,Duplicate %,Date Range,Unique States,Unique Districts,Unique Pincodes
+Enrolment,1006029,0.0,22957,2.28,2025-03-02 00:00:00 to 2025-12-31 00:00:00,55,985,19463
+Demographic,2071700,0.0,473601,22.86,2025-03-01 00:00:00 to 2025-12-29 00:00:00,65,983,19742
+Biometric,1861108,0.0,94896,5.1,2025-03-01 00:00:00 to 2025-12-29 00:00:00,57,974,19707
